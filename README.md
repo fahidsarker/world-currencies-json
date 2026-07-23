@@ -32,6 +32,15 @@ The file [`currencies.json`](currencies.json) contains **110** currencies. Each 
 }
 ```
 
+## Download
+
+Download the latest dataset without cloning the repo:
+
+```bash
+curl -fsSL -o currencies.json \
+  https://raw.githubusercontent.com/fahidsarker/world-currencies-json/main/currencies.json
+```
+
 ## Contributing
 
 This dataset is meant to stay accurate and complete. **Feel free to fork this repo and open a pull request** if:
